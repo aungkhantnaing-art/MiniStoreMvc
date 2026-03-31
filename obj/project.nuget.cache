@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "6MyOCn9x56E=",
+  "dgSpecHash": "Y4mmTmy2NzE=",
   "success": true,
   "projectFilePath": "C:\\Users\\DELL\\Desktop\\TestingMVC\\MyWebProject-MiniStore\\MyWebProject-MiniStore.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\DELL\\.nuget\\packages\\bcrypt.net-next\\4.1.0\\bcrypt.net-next.4.1.0.nupkg.sha512",
     "C:\\Users\\DELL\\.nuget\\packages\\microsoft.bcl.cryptography\\9.0.13\\microsoft.bcl.cryptography.9.0.13.nupkg.sha512",
     "C:\\Users\\DELL\\.nuget\\packages\\microsoft.data.sqlclient\\7.0.0\\microsoft.data.sqlclient.7.0.0.nupkg.sha512",
     "C:\\Users\\DELL\\.nuget\\packages\\microsoft.data.sqlclient.extensions.abstractions\\1.0.0\\microsoft.data.sqlclient.extensions.abstractions.1.0.0.nupkg.sha512",
